@@ -1,0 +1,31 @@
+html,
+body {
+  height: 100%;
+  background-color: rgb(215, 217, 217);
+  
+}
+ 
+
+.form-signin {
+  max-width: 300px;
+  padding: 1rem;
+  background-image: url(./imagenes/finic.jpg);
+}
+
+
+.form-signin .form-floating:focus-within {
+  z-index: 2;
+}
+
+.form-signin input[type="usuario"] {
+  margin-bottom: -1px;
+  border-bottom-right-radius: 0;
+  border-bottom-left-radius: 0;
+}
+
+.form-signin input[type="clave"] {
+  margin-bottom: 10px;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+}
+

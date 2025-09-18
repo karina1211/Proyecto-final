@@ -1,0 +1,73 @@
+body
+   h1,h2, h5{ color: rgb(0, 0, 0)}
+   h4{color: white;}
+   
+    
+      
+    .arreglo .parrafo1{
+      width: 1350px;
+      height: 8px; 
+
+     background-image: url(./imagenes/computadora/Fcomputador.png);
+     background-repeat: no-repeat;
+     background-size: cover;
+     background-position: center;
+     padding-top: 350px;
+     padding-bottom:10px;
+
+    }    
+
+    .arreglo .parrafo2{
+    
+
+      background: #ffffff;
+      text-align:center;
+      font-size: 15px;
+      padding-bottom: 10px;
+      padding-top: 20PX;
+      text-align: center;
+      
+    }
+
+    .header{
+    background-color: #b5d9f8;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+    padding: 5px 10%;
+    position: fixed;
+     top: 0;          
+      width: 100%;    
+     z-index: 1000;
+    
+
+   }
+  .header .btn{
+    box-shadow:0 5px 10px rgba(0,0,0,0.5);
+  }
+
+ 
+  
+   .header .nav-links{
+    list-style: none;
+    
+   }
+
+   .header.nav-links li{
+    display: inline-block;
+    padding: 0 20px;
+   }
+
+   .header .nav-links li:hover{
+    transform: scale(1.1);
+   }
+   .header .nav-links a{
+     font-size: 700;
+     color: black;
+     text-decoration: none;
+   }
+   .header .nav-links li a:hover{
+    color: navy;
+   }
+     
